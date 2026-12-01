@@ -7,7 +7,6 @@
 - 😄 Any pronouns
 
 ### Live projects
-- [🖥️ Selene - CMP](https://selene.nlt-iot.com)
 - [🖥️ Black Hole](https://elloramir.github.io/black-hole/)
 - [🖥️ Digit Recognition](https://elloramir.github.io/MNIST)
 - [🖥️ Pomodev](https://elloramir.github.io/pomodev/)
